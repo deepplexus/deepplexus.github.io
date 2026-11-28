@@ -1,42 +1,69 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sk">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DeepPlexus | AI & Web Automation</title>
+<meta name="theme-color" content="#081321">
+<meta name="description" content="DeepPlexus: AI riešenia, moderné weby a automatizácia pre podnikanie.">
+<title>DeepPlexus — Inteligentné riešenia</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#091525;color:white;font-family:Arial,sans-serif}
-header{padding:22px 7%;border-bottom:1px solid #26354a;font-weight:bold;color:#f97316}
-main{max-width:1000px;margin:auto;padding:90px 7%}
-h1{font-size:clamp(42px,8vw,76px);margin:0}
-h1 span{color:#f97316}
-p{color:#c4d0df;line-height:1.7;font-size:18px}
-.btn{display:inline-block;background:#f97316;color:#091525;padding:15px 24px;border-radius:9px;text-decoration:none;font-weight:bold}
-section{margin-top:80px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.card{background:#142840;padding:25px;border:1px solid #25456b;border-radius:14px}
-.card h3{color:#f97316}
-footer{padding:30px;text-align:center;color:#8fa3bc;border-top:1px solid #26354a}
+:root{--bg:#081321;--panel:#10233a;--line:#29435c;--text:#f5f8fc;--muted:#b4c4d5;--accent:#f97316}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit}.wrap{max-width:1100px;margin:auto;padding:0 24px}
+header{border-bottom:1px solid var(--line);background:#081321ed}
+nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{font-size:19px;font-weight:900;letter-spacing:.13em;text-decoration:none}.logo span{color:var(--accent)}
+.links{display:flex;gap:24px;align-items:center}.links a{text-decoration:none;color:var(--muted);font-size:14px}.links a:hover{color:white}
+.hero{position:relative;overflow:hidden;padding:115px 0 105px;background:radial-gradient(ellipse at 80% 30%,#183d60 0%,transparent 50%)}
+.eyebrow{color:var(--accent);font-weight:800;letter-spacing:.17em;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(42px,7vw,82px);line-height:1.07;letter-spacing:-.055em;max-width:850px;margin:18px 0 26px}
+h1 span{color:var(--accent)}.lead{max-width:650px;color:var(--muted);font-size:clamp(17px,2.4vw,21px)}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 24px;border-radius:10px;font-weight:800;text-decoration:none;transition:transform .2s}.btn:hover{transform:translateY(-2px)}
+.primary{background:var(--accent);color:#101826}.secondary{border:1px solid #60748b;color:white}
+section{padding:80px 0}.section-title{font-size:clamp(30px,4vw,44px);line-height:1.2;letter-spacing:-.035em;margin:8px 0 14px}.section-intro{color:var(--muted);max-width:680px;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{background:linear-gradient(150deg,#132a43,#0e2034);border:1px solid var(--line);border-radius:18px;padding:30px;min-height:245px}
+.num{font-size:13px;color:var(--accent);font-weight:900;letter-spacing:.1em}.card h3{font-size:23px;line-height:1.25;margin:22px 0 12px}.card p{color:var(--muted);margin:0}
+.band{background:#0c1d30;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.step strong{display:block;color:var(--accent);margin-bottom:10px}.step p{color:var(--muted);margin:6px 0}
+.contact{padding:90px 0;text-align:center}.contact p{color:var(--muted);max-width:590px;margin:0 auto 30px}
+footer{border-top:1px solid var(--line);padding:26px 0;color:#8da3ba;font-size:14px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){.links{gap:12px}.links a:first-child{display:none}.hero{padding:85px 0 75px}.grid,.steps{grid-template-columns:1fr}.card{min-height:0}section{padding:65px 0}.logo{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 </head>
 <body>
-<header>DEEP PLEXUS</header>
-<main>
+<header><div class="wrap"><nav aria-label="Hlavná navigácia">
+<a class="logo" href="#domov">DEEP<span>PLEXUS</span></a>
+<div class="links"><a href="#sluzby">Služby</a><a href="#postup">Ako pracujeme</a><a href="#kontakt">Kontakt</a></div>
+</nav></div></header>
+<main id="domov">
+<div class="hero"><div class="wrap">
+<div class="eyebrow">AI · Web · Automatizácia</div>
 <h1>Inteligentné riešenia.<br><span>Skutočné výsledky.</span></h1>
-<p>AI, automatizácia a moderné webové technológie pre podnikanie. Pomáhame premieňať opakujúcu sa prácu na efektívne digitálne procesy.</p>
-<a class="btn" href="mailto:deepplexus@gmail.com">Kontaktovať nás</a>
-<section>
-<h2>Naše služby</h2>
-<div class="cards">
-<div class="card"><h3>AI riešenia</h3><p>Inteligentní asistenti a praktické využitie umelej inteligencie.</p></div>
-<div class="card"><h3>Webové projekty</h3><p>Moderné weby a digitálna prezentácia značiek.</p></div>
-<div class="card"><h3>Automatizácia</h3><p>Prepojenie nástrojov a zjednodušenie pracovných procesov.</p></div>
-</div>
-</section>
+<p class="lead">Pomáhame firmám a podnikateľom využívať moderné technológie zmysluplne. Menej rutiny, prehľadnejšie procesy a digitálne nástroje, ktoré dávajú zmysel.</p>
+<div class="actions"><a class="btn primary" href="mailto:deepplexus@gmail.com?subject=Z%C3%A1ujem%20o%20spolupr%C3%A1cu%20DeepPlexus">Napísať nám ↗</a><a class="btn secondary" href="#sluzby">Preskúmať služby</a></div>
+</div></div>
+<section id="sluzby"><div class="wrap">
+<div class="eyebrow">Čo robíme</div><h2 class="section-title">Technológie v službách vášho podnikania.</h2>
+<p class="section-intro">Od prvého nápadu po praktické riešenie. Zameriavame sa na nástroje, ktoré šetria čas a zjednodušujú každodennú prácu.</p>
+<div class="grid">
+<article class="card"><div class="num">01 / AI</div><h3>AI riešenia</h3><p>Inteligentní asistenti, spracovanie informácií a praktické využitie umelej inteligencie v bežných procesoch.</p></article>
+<article class="card"><div class="num">02 / WEB</div><h3>Webové projekty</h3><p>Moderné, responzívne weby a prehľadná digitálna prezentácia značiek, služieb a produktov.</p></article>
+<article class="card"><div class="num">03 / FLOW</div><h3>Automatizácia</h3><p>Prepojenie aplikácií a odstránenie opakujúcich sa manuálnych krokov tam, kde to má význam.</p></article>
+</div></div></section>
+<section class="band" id="postup"><div class="wrap">
+<div class="eyebrow">Jednoduchý postup</div><h2 class="section-title">Od problému k riešeniu.</h2>
+<div class="steps">
+<div class="step"><strong>01 — Porozumieme</strong><p>Spoločne si ujasníme cieľ, súčasný proces a najväčšie prekážky.</p></div>
+<div class="step"><strong>02 — Navrhneme</strong><p>Vyberieme primeraný postup a nástroje bez zbytočnej komplikovanosti.</p></div>
+<div class="step"><strong>03 — Zrealizujeme</strong><p>Riešenie pripravíme, otestujeme a vysvetlíme jeho používanie.</p></div>
+</div></div></section>
+<section class="contact" id="kontakt"><div class="wrap">
+<div class="eyebrow">Spojme sa</div><h2 class="section-title">Máte nápad alebo problém na vyriešenie?</h2>
+<p>Napíšte nám stručne, čo potrebujete. Pozrieme sa na možnosti spolupráce a navrhneme ďalší krok.</p>
+<a class="btn primary" href="mailto:deepplexus@gmail.com?subject=Kontakt%20DeepPlexus">Kontaktovať DeepPlexus ↗</a>
+</div></section>
 </main>
-<footer>© 2026 DeepPlexus</footer>
+<footer><div class="wrap foot"><span>© 2026 DeepPlexus</span><span>AI & Web Automation</span></div></footer>
 </body>
 </html>
-<!-- test pristupu DeepPlexus -->
-
